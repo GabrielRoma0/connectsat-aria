@@ -158,6 +158,6 @@ A IA **ARIA** foi instruída com:
 
 ## Vídeo de demonstração
 
-🔗 [Assistir demonstração no YouTube](https://www.youtube.com/watch?v=SEU_ID_AQUI)
+🔗 [Assistir demonstração no YouTube](https://www.youtube.com/watch?v=9tbE1OJr1ho)
 
 > Configurado como "Não listado" no YouTube.
